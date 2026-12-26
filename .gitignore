@@ -1,0 +1,9 @@
+/target/
+/Zap-*-Windows-x64/
+/*.log
+/*.zip
+/dist/
+.env
+.env.*
+*.key
+*.pem

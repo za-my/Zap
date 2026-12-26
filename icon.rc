@@ -1,0 +1,24 @@
+1 ICON "assets/zap.ico"
+
+1 VERSIONINFO
+FILEVERSION ZAP_VERSION,0
+PRODUCTVERSION ZAP_VERSION,0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Zap"
+            VALUE "FileVersion", ZAP_VERSION_STR
+            VALUE "OriginalFilename", "Zap.exe"
+            VALUE "ProductName", "Zap"
+            VALUE "ProductVersion", ZAP_VERSION_STR
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
